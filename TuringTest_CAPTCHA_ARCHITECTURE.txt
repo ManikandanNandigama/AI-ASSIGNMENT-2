@@ -1,0 +1,97 @@
+1. Turing Test Implementation and Architecture
+Idea
+
+The Turing Test is used to check whether a machine behaves like a human during conversation. If a human judge cannot distinguish between the machine and a human, the machine is considered intelligent.
+
+Architecture Design
+
+Components
+
+Human Judge Interface
+
+Interface where the judge asks questions.
+
+The judge does not know whether responses come from a human or a machine.
+
+Communication Module
+
+Transfers messages between the judge, human participant, and AI system.
+
+Human Participant
+
+A real person who answers the judge s questions.
+
+AI Chat System
+
+A chatbot or AI program that generates responses.
+
+Response Manager
+
+Randomly routes responses to the judge so the identity is hidden.
+
+Evaluation Module
+
+The judge decides whether the responses are from a human or machine.
+
+Working Steps
+
+The judge sends questions through the interface.
+
+The system forwards questions to both the AI system and the human participant.
+
+Both send replies.
+
+The system hides the identity of the sender.
+
+The judge reads the responses and guesses which is the machine.
+
+If the judge cannot reliably identify the machine, the AI passes the test.
+
+2. CAPTCHA Implementation and Architecture
+Idea
+
+CAPTCHA is used to distinguish humans from automated bots on websites.
+
+Architecture Design
+
+Components
+
+User Interface
+
+Displays the CAPTCHA challenge (image, text, puzzle).
+
+CAPTCHA Generator
+
+Generates random characters, images, or puzzles.
+
+Distortion Engine
+
+Adds noise, distortion, or rotation to prevent machine recognition.
+
+Challenge Database
+
+Stores generated CAPTCHA values.
+
+Verification Module
+
+Compares user input with the correct answer.
+
+Security Module
+
+Blocks suspicious repeated attempts.
+
+Working Steps
+
+User opens a webpage requiring verification.
+
+The CAPTCHA generator creates a random challenge.
+
+The distorted image or puzzle is shown to the user.
+
+The user enters the answer.
+
+The verification module checks the response.
+
+If correct ? access is granted.
+
+If incorrect ? a new CAPTCHA is generated.
